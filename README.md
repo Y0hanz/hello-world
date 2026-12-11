@@ -1,5 +1,5 @@
 # Git and GitHub Internship Project
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25086194.svg)](https://doi.org/10.5281/zenodo.25086194)
 ## Overview
 
 A practical project demonstrating **version control**
@@ -32,7 +32,7 @@ gcc hello.c -o hello
 - [x] Repository initialization
 - [x] Commit management
 - [x] Branch creation
-- [ ] Website publishing
+- [X] Website publishing
 
 > Version control helps maintain a reliable development history.
 
